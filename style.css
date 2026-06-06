@@ -1,0 +1,233 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    background:linear-gradient(
+        -45deg,
+        #667eea,
+        #764ba2,
+        #6a11cb,
+        #2575fc
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+.container{
+
+    width:750px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.25);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,0.25);
+}
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.header h1{
+
+    color:white;
+
+    font-size:48px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    margin-bottom:10px;
+}
+
+.header p{
+
+    color:#e2e8f0;
+
+    font-size:16px;
+}
+
+#studentName{
+
+    width:100%;
+
+    margin-bottom:15px;
+}
+
+.form-section{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:12px;
+}
+
+input{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.2);
+
+    color:white;
+
+    font-size:15px;
+}
+
+input::placeholder{
+
+    color:#e2e8f0;
+}
+
+input:focus{
+
+    outline:none;
+
+    transform:scale(1.02);
+
+    box-shadow:
+    0 0 15px rgba(255,255,255,0.4);
+}
+
+button{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:white;
+
+    color:#4f46e5;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.3);
+}
+
+#output{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.2);
+
+    backdrop-filter:blur(10px);
+
+    text-align:center;
+}
+
+#output h2{
+
+    color:white;
+
+    margin:12px 0;
+}
+
+.pass{
+
+    color:#7CFF8D;
+    font-weight:bold;
+}
+
+.fail{
+
+    color:#FF9A9A;
+    font-weight:bold;
+}
+
+.footer{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#e2e8f0;
+
+    font-size:14px;
+}
+
+@media(max-width:768px){
+
+    .container{
+        width:100%;
+    }
+
+    .form-section{
+        grid-template-columns:1fr;
+    }
+
+    .header h1{
+        font-size:36px;
+    }
+}
